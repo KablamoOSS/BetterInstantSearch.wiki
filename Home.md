@@ -14,7 +14,7 @@ Once Better Instant Search is installed you can access it though the App's dropd
 
 ![Better Instant Search location](https://raw.githubusercontent.com/KablamoOSS/BetterInstantSearch/main/installed.png)
 
-It will take minute or so for Better Instant Search to be allowed to index your content from Confluence but once it starts you will be able to start searching. When finished it will re-index every hour to remain in sync with your Confluence install.
+It will take minute or two for Better Instant Search to be allowed to index your content from Confluence but once it starts you will be able to start searching. When finished it will re-index every hour to remain in sync with your Confluence install.
 
 ## Searching
 
@@ -25,6 +25,8 @@ You could for instance search for `luence` to find `confluence`, or just `luen` 
 Because of way Better Instant Search works you can perform searches that the default Confluence search cannot. For example a search for `.168.` will match pages which list IP addresses such as `192.168.0.100`. This applies across pasted code snippets `i++` and such.
 
 ![Example usage](https://github.com/KablamoOSS/BetterInstantSearch/raw/main/usage.gif)
+
+The little number at the end of each title is the score of the document. You can ignore this for the most part but can be useful to see how relevant a document is to your search. 
 
 ### Exact Match
 
