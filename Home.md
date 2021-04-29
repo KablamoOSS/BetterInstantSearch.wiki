@@ -18,13 +18,17 @@ It will take minute or so for Better Instant Search to be allowed to index your 
 
 ## Searching
 
-Searching is a matter of typing a single or multiple characters. You can search for any portion of a term. For example a search for
+Searching is a matter of typing a single or multiple characters. Better Instant Search will update the results as you type, so you can find what you want in a few keystrokes. You can also search for any part of a word or term in your documents. 
 
-`.168.`
+You could for instance search for `luence` to find `confluence`, or just `luen` as both would find it correctly.. You can also filter down your search results by time, space or type if you require. Click the filter and the updated results will apply instantly.
 
-Will match pages which list IP addresses such as `192.168.0.100`. You could also search for `luence` to find `confluence`. You can also filter down your search results by time, space or type if you require. Click the filter and the updated results will apply instantly.
+Because of way Better Instant Search works you can perform searches that the default Confluence search cannot. For example a search for `.168.` will match pages which list IP addresses such as `192.168.0.100`. This applies across pasted code snippets `i++` and such.
 
 ![Example usage](https://github.com/KablamoOSS/BetterInstantSearch/raw/main/usage.gif)
+
+### Exact Match
+
+You can perform case insensitive exact match by wrapping your terms in `"`. An example of this would be `"better search"` which would match exactly.
 
 ### Regular Expressions
 
