@@ -27,8 +27,8 @@ Because of way Better Instant Search works you can perform searches that the def
 This also applies to other languages. So if you for instance mix Chinese and English (or any other languages) your search will still work for either! For example given the following text,
 
 ```
-在东南亚部分地区被日本占领期间，日本采取了种族分治和挑拨离间的政策，比如利用马来人担任警察围剿抗日华人；引导和鼓励马来人用“Orang Cina”（支那人）而不是“Tiongkok”（中国）来指称华人，刻意制造矛盾和摩擦。
-上图是1963年11月间，在北京政府资助支持和动员印尼华人社区出钱出力积极配合下，印尼在首都雅加达举行了规模盛大的第一届“新兴力量运动会”（Games of the New Forces，苏加诺按印尼语拼音，简称为“GANEFO”）。事缘印尼在1962年主办“亚洲运动会”时，以政治和宗教原因，拒绝中华民国和以色列参加而违反了奥林匹克宪章，国际奥委会宣布不承认这届“亚运会”，随后并暂停印尼的会籍以示惩戒；而中华人民共和国也因代表权问题退出国际奥委会，两国便联合“另起炉灶”，创立与国际奥委会分庭抗礼的世界体育组织的大型国际运动会。在1966年苏加诺政权被推翻以后，这个只举办一届的“GANEFO”也就不了了之破产告终。
+在东南亚部分地区被日本占领期间，日本采取了种族分治和挑拨离间的政策，比如利用马来人担任警察围剿抗日华
+而不是“Tiongkok”（中国）来指称华人，刻意制造矛盾和摩擦。
 ```
 
 A Confluence search for Tiong would not normally find anything. However Better Instant Search has no problem with this and returns the result as you would expect.
