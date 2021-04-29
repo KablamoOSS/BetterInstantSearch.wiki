@@ -31,7 +31,7 @@ This also applies to other languages. So if you for instance mix Chinese and Eng
 而不是“Tiongkok”（中国）来指称华人，刻意制造矛盾和摩擦。
 ```
 
-A Confluence search for Tiong would not normally find anything. However Better Instant Search has no problem with this and returns the result as you would expect.
+A Confluence search for `tiong` would not normally find anything. However Better Instant Search has no problem with this and returns the result as you would expect.
 
 ![Example usage](https://github.com/KablamoOSS/BetterInstantSearch/raw/main/usage.gif)
 
